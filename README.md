@@ -1,7 +1,4 @@
-# Professional Documentation for Spam Detection Repository
  
-
-```markdown
 # Spam Detection using RNN, Word2Vec & TF-IDF
 
 A comprehensive comparative study of spam detection techniques using traditional machine learning (TF-IDF) and deep learning (RNN with Word2Vec embeddings) approaches.
